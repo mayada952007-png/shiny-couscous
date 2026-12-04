@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happybirthday🎉 💗</title>
+<style>
+*{box-sizing:border-box;font-family:Tahoma,sans-serif}
+body{margin:0;background:#fff0f5;color:#5a2a3a;text-align:center}
+.hidden{display:none!important}
+#lock{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#ffeef5;padding:20px}
+input{padding:14px;border-radius:30px;border:2px solid #ff8fb3;text-align:center;font-size:18px;width:220px}
+button{background:#ff5c8a;color:#fff;border:none;padding:13px 35px;border-radius:30px;font-size:18px;margin-top:15px;cursor:pointer}
+.fall{position:fixed;top:-40px;font-size:28px;animation:fall linear forwards;z-index:99;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+#main{padding:20px;max-width:650px;margin:auto}
+.big-text{font-size:32px;font-weight:900;color:#ff2e7e;line-height:1.6;margin:40px 0}
+.card{background:#fff;border-radius:25px;padding:25px;margin:25px 0;box-shadow:0 10px 30px rgba(0,0,0,.07);text-align:right;line-height:2.3;font-size:18px}
+.card h2{text-align:center;color:#ff2e7e}
+.card p{line-height:2.3;margin:0}
+.photos img{width:100%;border-radius:20px;margin:12px 0}
+video{width:100%;border-radius:20px;margin:12px 0;background:#000}
+audio{width:100%;margin:15px 0}
+.song-box{background:#fff;border:2px dashed #ff5c8a;border-radius:20px;padding:15px;margin:20px 0;text-align:center}
+</style>
+</head>
+<body>
+
+<div id="lock">
+<div style="font-size:80px">💌</div>
+<h1>جاهزة يا يويو؟؟ 🥹</h1>
+<p>رقمك المميز ي قمر😊</p>
+<input type="password" id="pass" placeholder="اكتبي الباسورد هنا" inputmode="numeric">
+<br><button onclick="checkPass()">Unlock 💗</button>
+<p id="error" style="color:red"></p>
+<p style="font-size:12px;color:#aaa;line-height:2">عايزة اقولك اني بحبك اوي 🥹💗<br>
+وان وجودك ف حياتي احلي حاجه حصلتلي ✨<br>
+وان كل سنه بتعدي وانتي معايا بتبقي احلي من اللي قبلها 🤍<br>
+عقبال 100 سنه واحنا مع بعض، ونفضل نكبر سوا، ونحقق كل اللي بنحلم بيه سوا 🎂<br>
+يا روح قلب مياده 😘💗 🎂</p>
+</div>
+
+<div id="main" class="hidden">
+<h2>اميره ديسمبر💗</h2>
+
+<!-- الاغنية الاولى -->
+<div class="song-box">
+<p>🎵 بحبكك انااا</p>
+<audio controls loop><source src="جوايا حاجه.mp3" type="audio/mpeg"></audio>
+</div>
+
+
+<div class="big-text">كل سنة  وانتي اميرتي 💕<br>🎀<br>💗💗💗</div>
+
+<div class="card"><h2>💌 </h2><p>عيد ميلاد حته مني ومن قلبي 🎂❤️<br><br>
+وطبعا انتي عارفه غلاوتك في قلبي ايه، ومهما كتبت عمري ما هيكفي حبي ليكي ومش هيخلص والله، وربنا يعلم انتي عندي في قلبي ايه يا عيوني 😍<br><br>
+يكفيني من حظوظ الدنيا اني كسبتك، يا احن واطيب قلب في الدنيا 🌍<br><br>
+كل سنه وانتي احلي حاجه في حياتي<br>
+كل سنه وانتي معايا وقلبي<br>
+كل سنه وانتي طيبه وانتي اختي وصحبتي واحن واحده في الدنيا<br>
+وبير اسراري والشخص اللي اعتمد عليه في كل حاجه حرفيا بمعني الكلمه<br><br>
+كل سنه وانتي سند وضهر اعتمد عليه في كل حاجه حلوه في حياتي<br>
+كل سنه وانتي روحي وحياتي وقلبي<br>
+كل سنه وانتي في حياتي وانتي كل حياتي ❤️<br><br>
+ربنا يخليكي ليا يارب، متطلعيش درس في حياتي حرفيا، هقضي حياتي كلها معنديش اغلي منك<br>
+ربنا يحفظك ليا وتحققي كل اللي بتتمنيه، واشوفك اسعد واحده في الدنيا كلها يا حبيبت قلبي وحياتي 😍🌍🏡❤️❤️🥹<br><br>20 🎉 ،
+</p></div>
+
+<!-- الصور -->
+<div class="card"><h2>📸 الاميره </h2>
+<div class="photos">
+<img src="yara5.jpg">
+<img src="yara6.jpg">
+<img src="yara7.jpg">
+</div>
+<p style="text-align:center"> *Hello 20 🎂✨*
+
+Hello to a new year, new dreams, and a new version of my favorite person.
+Happy 20th Birthday, my Yoyo. You’re officially 20 and still the most beautiful soul I know.
+Here’s to us, to growing up together, and to forever.
+I love you, my December princess 👑💗💗</p>
+</div>
+
+<!-- الفيديوهات -->
+<div class="card"><h2>🎥 </h2>
+<video controls src ="yy4.mp4"></video>
+<video controls src ="yy2.mp4"></video>
+<video controls src ="yy3.mp4"></video>
+<video controls src ="yy1.mp4"></video>
+</div>
+
+<!-- الاغنية الاخيرة -->
+<div class="song-box">
+<p>🎵 بغنيلك اهووو لحد ما ابو العيال يجي يغني هو😂😂</p>
+<audio controls loop><source src="بحبك.m4a" type="audio/mp4"></audio>
+<p style="font-size:16px">اعشقكك ي بت🤤 💗🎂</p>
+</div>
+
+</div>
+
+<script>
+function checkPass(){
+  var p = document.getElementById("pass").value;
+  if(p === "7122006"){
+    document.getElementById("lock").classList.add("hidden");
+    document.getElementById("main").classList.remove("hidden");
+    startFall();
+  } else {
+    document.getElementById("error").innerText = "الباسورد غلط يا قمر، حاولي تاني 🥹";
+  }
+}
+function startFall(){
+  var items = ["💗","🎂","🎈","🎁","🎉","✨","💖","🧁"];
+  setInterval(function(){
+    var h = document.createElement("div");
+    h.className = "fall";
+    h.innerText = items[Math.floor(Math.random()*items.length)];
+    h.style.left = Math.random()*90 + "vw";
+    h.style.fontSize = (Math.random()*15+22) + "px";
+    h.style.animationDuration = (Math.random()*3+2) + "s";
+    document.body.appendChild(h);
+    setTimeout(function(){ h.remove(); }, 5000);
+  }, 350);
+}
+</script>
+
+</body>
+</html>
